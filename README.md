@@ -13,6 +13,7 @@
 | [1406-stone-game-iii](https://github.com/swattik12/swat_1202/tree/master/1406-stone-game-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/swattik12/swat_1202/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1748-sum-of-unique-elements](https://github.com/swattik12/swat_1202/tree/master/1748-sum-of-unique-elements) |
+| [1992-find-all-groups-of-farmland](https://github.com/swattik12/swat_1202/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/swattik12/swat_1202/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/swattik12/swat_1202/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2256-minimum-average-difference](https://github.com/swattik12/swat_1202/tree/master/2256-minimum-average-difference) |
@@ -228,6 +229,7 @@
 |  |
 | ------- |
 | [0835-image-overlap](https://github.com/swattik12/swat_1202/tree/master/0835-image-overlap) |
+| [1992-find-all-groups-of-farmland](https://github.com/swattik12/swat_1202/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/swattik12/swat_1202/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/swattik12/swat_1202/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/swattik12/swat_1202/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -261,6 +263,7 @@
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/swattik12/swat_1202/tree/master/0301-remove-invalid-parentheses) |
+| [1992-find-all-groups-of-farmland](https://github.com/swattik12/swat_1202/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/swattik12/swat_1202/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Heap (Priority Queue)
 |  |
@@ -269,6 +272,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/swattik12/swat_1202/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/swattik12/swat_1202/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/swattik12/swat_1202/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Union-Find
